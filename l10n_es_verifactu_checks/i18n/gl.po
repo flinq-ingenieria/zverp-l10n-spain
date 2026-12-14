@@ -1,0 +1,206 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: l10n_es_verifactu_checks\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: Galician\n"
+"Language: gl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__message
+msgid "Advertencias"
+msgstr "Advertencias"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model,name:l10n_es_verifactu_checks.model_l10n_es_verifactu_checks_post_warning
+msgid "Conscious VERI*FACTU invoice emission warning"
+msgstr "Advertencia de emisión consciente de factura VERI*FACTU"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__create_date
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__display_name
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid ""
+"El NIF de la compañía emisora «%(vat)s» no es válido. Compruebe su formato y"
+" el carácter de control."
+msgstr ""
+"O NIF da empresa emisora «%(vat)s» non é válido. Comprobe o seu formato e o "
+"carácter de control."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid ""
+"El NIF del desarrollador VERI*FACTU «%(vat)s» no es válido. Compruebe su "
+"formato y el carácter de control."
+msgstr ""
+"O NIF do desenvolvedor VERI*FACTU «%(vat)s» non é válido. Comprobe o seu "
+"formato e o carácter de control."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid ""
+"El NIF español del destinatario «%(vat)s» no es válido. Compruebe su formato"
+" y el carácter de control."
+msgstr ""
+"O NIF español do destinatario «%(vat)s» non é válido. Comprobe o seu formato"
+" e o carácter de control."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid "El destinatario no tiene identificación fiscal."
+msgstr "O destinatario non ten identificación fiscal."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid "El destinatario no tiene nombre o razón social."
+msgstr "O destinatario non ten nome ou razón social."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid "El destinatario no tiene país asignado."
+msgstr "O destinatario non ten país asignado."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#: model_terms:ir.ui.view,arch_db:l10n_es_verifactu_checks.post_warning_wizard_view_form
+#, python-format
+msgid "Emitir con advertencias VERI*FACTU"
+msgstr "Emitir con advertencias de VERI*FACTU"
+
+#. module: l10n_es_verifactu_checks
+#: model_terms:ir.ui.view,arch_db:l10n_es_verifactu_checks.post_warning_wizard_view_form
+msgid "Emitir igualmente"
+msgstr "Emitir igualmente"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__move_ids
+msgid "Facturas"
+msgstr "Facturas"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model,name:l10n_es_verifactu_checks.model_account_move
+msgid "Journal Entry"
+msgstr "Asento contable"
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid "La factura no tiene fecha de factura."
+msgstr "A factura non ten data de factura."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/wizards/post_warning_wizard.py:0
+#, python-format
+msgid ""
+"La factura se emitió conscientemente pese a las siguientes advertencias "
+"VERI*FACTU:"
+msgstr ""
+"A factura emitiuse conscientemente a pesar das seguintes advertencias "
+"VERI*FACTU:"
+
+#. module: l10n_es_verifactu_checks
+#: model_terms:ir.ui.view,arch_db:l10n_es_verifactu_checks.post_warning_wizard_view_form
+msgid ""
+"La factura será previsiblemente rechazada por la AEAT. Si decide\n"
+"                    emitirla igualmente, tendrá que subsanarla después. La decisión\n"
+"                    quedará registrada en el historial de la factura."
+msgstr ""
+"A factura será previsiblemente rexeitada pola AEAT. Se decide\n"
+"                    emitila igualmente, terá que subsanala despois. A decisión\n"
+"                    quedará rexistrada no historial da factura."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid ""
+"La fecha de factura (%(invoice_date)s) es futura. La AEAT rechazará el "
+"registro VERI*FACTU."
+msgstr ""
+"A data de factura (%(invoice_date)s) é futura. A AEAT rexeitará o rexistro "
+"VERI*FACTU."
+
+#. module: l10n_es_verifactu_checks
+#. odoo-python
+#: code:addons/l10n_es_verifactu_checks/models/account_move.py:0
+#, python-format
+msgid ""
+"Las siguientes facturas tienen advertencias que pueden provocar el rechazo de su registro VERI*FACTU:\n"
+"\n"
+"%(details)s"
+msgstr ""
+"As seguintes facturas teñen advertencias que poden provocar o rexeitamento do seu rexistro VERI*FACTU:\n"
+"\n"
+"%(details)s"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning____last_update
+msgid "Last Modified on"
+msgstr "Última modificación o"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model.fields,field_description:l10n_es_verifactu_checks.field_l10n_es_verifactu_checks_post_warning__write_date
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model,name:l10n_es_verifactu_checks.model_verifactu_mixin
+msgid "VERI*FACTU mixin"
+msgstr "Mixin VERI*FACTU"
+
+#. module: l10n_es_verifactu_checks
+#: model:ir.model,name:l10n_es_verifactu_checks.model_validate_account_move
+msgid "Validate Account Move"
+msgstr "Validar asento contable"
+
+#. module: l10n_es_verifactu_checks
+#: model_terms:ir.ui.view,arch_db:l10n_es_verifactu_checks.post_warning_wizard_view_form
+msgid "Volver a corregirla"
+msgstr "Volver corrixila"
+
+#. module: l10n_es_verifactu_checks
+#: model_terms:ir.ui.view,arch_db:l10n_es_verifactu_checks.post_warning_wizard_view_form
+msgid "¿Confirma que desea emitir la factura pese a estas advertencias?"
+msgstr "Confirma que desexa emitir a factura malia estas advertencias?"
