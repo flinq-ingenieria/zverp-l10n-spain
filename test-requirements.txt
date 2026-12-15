@@ -1,0 +1,4 @@
+# Módulos de OCA (l10n-spain) de los que dependen los de este repo; oca-ci y
+# runboat los instalan antes de probar. Fijados a la serie 16.0.
+odoo-addon-l10n_es_facturae_face==16.0.*
+odoo-addon-l10n_es_verifactu_oca==16.0.*
